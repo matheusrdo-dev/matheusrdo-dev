@@ -61,6 +61,11 @@ categoria e filtrar por mês e tipo. Os dados ficam salvos no navegador.
 Minha página de apresentação como desenvolvedor: formação, habilidades e
 todos os meus projetos com filtro por categoria.
 
+### 🎵 [Onda Sonora](https://github.com/matheusrdo-dev/onda-sonora)
+App de música estilo Spotify onde qualquer artista pode subir suas músicas:
+player, busca, playlists, curtidas e planos. Servidor Node.js com API REST
+própria — deploy via Railway ou Render.
+
 ---
 
 ## 📊 GitHub Stats
