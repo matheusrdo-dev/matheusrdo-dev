@@ -66,6 +66,11 @@ App de música estilo Spotify onde qualquer artista pode subir suas músicas:
 player, busca, playlists, curtidas e planos. Servidor Node.js com API REST
 própria — deploy via Railway ou Render.
 
+### 🤝 [Instituto MR](https://github.com/matheusrdo-dev/instituto-mr)
+Site institucional com aplicativo de doações — "Conectando Generosidade":
+entidades apoiadas, central de doação (Pix, cartão e boleto), portal da
+transparência e voluntariado.
+
 ---
 
 ## 📊 GitHub Stats
