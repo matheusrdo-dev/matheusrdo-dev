@@ -71,6 +71,17 @@ Site institucional com aplicativo de doações — "Conectando Generosidade":
 entidades apoiadas, central de doação (Pix, cartão e boleto), portal da
 transparência e voluntariado.
 
+### 🎮 [Corrida Espacial](https://muse.ai/s/corrida-espacial-iz6xrf00nwgxu/fS1SNrqdty0Cx79Bepnlh6Yvuvanoh0ebKLtclYHkWY)
+Jogo arcade retrô futurista: pilote a nave, desvie de asteroides e naves
+inimigas, atire com laser e some pontos — a dificuldade aumenta a cada fase,
+com ranking das melhores corridas. Jogue direto no navegador.
+
+### 🧒 [Mundo Encantado Kids](https://www.kwai.com/@mundoencantado.kids)
+Canal infantil de música com animação 3D: uma coelhinha, um ursinho, um
+pintinho e uma gatinha cantam e ensinam brincando. Conteúdo publicado no
+TikTok, Instagram Reels, Kwai e YouTube, com produção feita com ferramentas
+de IA.
+
 ---
 
 ## 📊 GitHub Stats
